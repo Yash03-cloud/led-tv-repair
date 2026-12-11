@@ -39,7 +39,7 @@ export default function About() {
               </h3>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-                Since <span className="font-semibold text-blue-600">1990</span>, shree Electronic has been Wardha's premier destination for LED TV repair services. Founded with a commitment to quality and customer satisfaction, we have built our reputation on expertise, honesty, and reliable service.
+                Since <span className="font-semibold text-blue-600">1990</span>, <span className="font-semibold text-slate-800">Shree Electronics (Shree Electronic, Wardha)</span> has been Wardha's premier destination for LED TV repair services. Founded with a commitment to quality and customer satisfaction, we have built our reputation on expertise, honesty, and reliable service.
               </p>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed">

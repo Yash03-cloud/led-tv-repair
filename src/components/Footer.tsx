@@ -21,7 +21,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-gray-400 mb-4">
-              Wardha's most trusted LED TV repair service provider for over 35 years.
+              Shree Electronics (Shri Electronic) — Wardha's most trusted LED TV repair service provider for over 35 years.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="bg-gray-800 p-2 rounded-lg hover:bg-orange-500 transition">
