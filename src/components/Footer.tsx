@@ -16,7 +16,7 @@ export default function Footer() {
             <div className="flex items-center space-x-2 mb-4">
               <Tv className="h-8 w-8 text-orange-500" />
               <div>
-                <h3 className="text-xl font-bold">Shri Electronic</h3>
+                <h3 className="text-xl font-bold">shree Electronic</h3>
                 <p className="text-sm text-gray-400">Since 1990</p>
               </div>
             </div>
@@ -115,7 +115,7 @@ export default function Footer() {
         <div className="border-t border-gray-800 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-gray-400 text-sm text-center md:text-left">
-              &copy; 2024 Shri Electronic LED TV Repair Services. All rights reserved.
+              &copy; 2024 shree Electronic LED TV Repair Services. All rights reserved.
             </p>
             <p className="text-gray-400 text-sm text-center">
               Design and develop by{' '}

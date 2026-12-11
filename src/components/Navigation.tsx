@@ -21,11 +21,10 @@ export default function Navigation() {
 
   return (
     <nav
-      className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        scrolled
+      className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled
           ? 'bg-white/95 backdrop-blur-lg shadow-md border-b border-slate-200/70'
           : 'bg-white/85 backdrop-blur-md border-b border-slate-100'
-      }`}
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16 sm:h-18">
@@ -38,7 +37,7 @@ export default function Navigation() {
             </div>
             <div>
               <h1 className="text-lg sm:text-xl font-bold text-slate-900 leading-tight">
-                Shri Electronic
+                shree Electronic
               </h1>
               <p className="text-[11px] font-medium text-orange-600 tracking-wide uppercase">
                 Since 1990
@@ -62,7 +61,7 @@ export default function Navigation() {
           <div className="flex items-center space-x-2 md:hidden">
             <a
               href="tel:+919890791900"
-              aria-label="Call Shri Electronic"
+              aria-label="Call shree Electronic"
               className="p-2.5 rounded-xl bg-blue-50 text-blue-700 active:scale-95 transition"
             >
               <Phone className="h-5 w-5" />

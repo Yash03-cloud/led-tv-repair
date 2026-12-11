@@ -11,7 +11,7 @@ export default function About() {
             Our Story
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">
-            About Shri Electronic
+            About shree Electronic
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-orange-500 to-amber-500 mx-auto rounded-full"></div>
         </Reveal>
@@ -39,7 +39,7 @@ export default function About() {
               </h3>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-                Since <span className="font-semibold text-blue-600">1990</span>, Shri Electronic has been Wardha's premier destination for LED TV repair services. Founded with a commitment to quality and customer satisfaction, we have built our reputation on expertise, honesty, and reliable service.
+                Since <span className="font-semibold text-blue-600">1990</span>, shree Electronic has been Wardha's premier destination for LED TV repair services. Founded with a commitment to quality and customer satisfaction, we have built our reputation on expertise, honesty, and reliable service.
               </p>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed">

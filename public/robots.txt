@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shree-electronics-tv-repair.netlify.app/sitemap.xml
+Sitemap: https://tv-repair-wardha.zintech04.com/sitemap.xml

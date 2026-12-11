@@ -45,7 +45,7 @@ export default function WhyChooseUs() {
           <span className="inline-block text-xs font-bold uppercase tracking-widest text-orange-300 bg-white/10 border border-white/15 px-3.5 py-1.5 rounded-full mb-3">
             Why Us
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold mb-4">Why Choose Shri Electronic?</h2>
+          <h2 className="text-3xl sm:text-4xl font-extrabold mb-4">Why Choose shree Electronic?</h2>
           <div className="w-20 h-1 bg-gradient-to-r from-orange-500 to-amber-500 mx-auto rounded-full mb-4"></div>
           <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto">
             The trusted choice for LED TV repairs in Wardha
@@ -78,7 +78,7 @@ export default function WhyChooseUs() {
               "Quality repairs, honest service, and customer satisfaction since 1990"
             </p>
             <p className="text-sm sm:text-base text-slate-300">
-              Join thousands of happy customers who trust Shri Electronic for all their TV repair needs
+              Join thousands of happy customers who trust shree Electronic for all their TV repair needs
             </p>
           </div>
         </Reveal>
