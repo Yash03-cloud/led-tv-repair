@@ -21,15 +21,15 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-gray-400 mb-4">
-              Shree Electronics (Shri Electronic) — Wardha's most trusted LED TV repair service provider for over 35 years.
+              Shree Electronics — Wardha's most trusted LED TV repair service provider for over 35 years.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="bg-gray-800 p-2 rounded-lg hover:bg-orange-500 transition">
+              {/* <a href="#" className="bg-gray-800 p-2 rounded-lg hover:bg-orange-500 transition">
                 <Facebook className="h-5 w-5" />
               </a>
               <a href="#" className="bg-gray-800 p-2 rounded-lg hover:bg-orange-500 transition">
                 <Twitter className="h-5 w-5" />
-              </a>
+              </a> */}
               <a
                 href="https://www.instagram.com/tv.repair.wardha?bqrl=MXF4enBrMjExZWF5Yg=="
                 target="_blank"

@@ -47,7 +47,7 @@ export default function Hero() {
             className="text-base sm:text-xl lg:text-2xl text-slate-200 max-w-2xl mx-auto leading-relaxed animate-fade-up"
             style={{ animationDelay: '250ms' }}
           >
-            Shree Electronics (Shri Electronic) — 35+ Years of Excellence in LED, Smart &amp; Android TV Repair in Wardha with Genuine Spare Parts
+            Shree Electronics — 35+ Years of Excellence in LED, Smart &amp; Android TV Repair in Wardha with Genuine Spare Parts
           </p>
 
           <div
